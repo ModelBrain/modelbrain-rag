@@ -243,6 +243,8 @@ npm test
 
 The tests use a small stand-in for ModelBrain (`test-support/stub-mcp-server.js`), so they run without it installed. There are no dependencies.
 
+If this is useful to you, a star on GitHub helps other people find it.
+
 ## License
 
 MIT, for this package. ModelBrain itself is separate, proprietary software; see [modelbrain.net](https://modelbrain.net) for its terms.
