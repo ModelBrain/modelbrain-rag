@@ -11,11 +11,9 @@ jobs:
       matrix:
         os: [ubuntu-latest, windows-latest]
         node: [18, 20, 22]
-        include:
-          - os: macos-latest
-            node: 22
+        # macOS is off for now: GitHub's hosted macOS arm64 runners had no capacity on 1 and 2 Dec 2026
+        # and the job was cancelled unstarted. To restore it, add macos-latest back to the os list.
     runs-on: ${{ matrix.os }}
-    continue-on-error: ${{ matrix.os == 'macos-latest' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
